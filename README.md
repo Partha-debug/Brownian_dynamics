@@ -12,9 +12,10 @@ Structure:
 How to Run:
 1. Install dependencies using conda:
    `conda env create -f env.yml`
+   
    `conda activate brownian`
 
-2. Run the simulation:
+3. Run the simulation:
    `python main.py`
 
 Output:
@@ -22,4 +23,5 @@ Results are saved in the 'output_...' directory, including:
 - Trajectory data (.npy, .csv)
 - Plots (.png)
 - Animation (.gif)
+
 
